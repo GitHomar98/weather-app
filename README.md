@@ -69,7 +69,7 @@ com.weatherapp
 
 ### 1. Clona il progetto
 ```
-git clone <repo-url>
+git clone https://github.com/GitHomar98/weather-app
 cd weather-app
 ```
 
